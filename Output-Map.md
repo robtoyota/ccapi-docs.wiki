@@ -4,6 +4,7 @@ The `output_map` is a dict that is passed to the [[api_output()|API Output]] Ent
 Demonstration of how to pass instructions through the `output_map`. This Item entity can return its own values, as well as the Options associated with it. Item has a method to return the Options, filtered to only return free Options (no additional cost).
 
 This output_map will request only the Item name, and its free Options.
+
 *Note: In the actual project, the OptionValues are where the additional costs are stored, not Option*
 
 ### Entity Class
