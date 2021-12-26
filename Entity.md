@@ -1,7 +1,9 @@
+Entities represent how our data is stored, and how it is accessed, and how it is outputted. 
 
+They are our primary data model classes (eg `Item`), and they define what properties an entity has (database columns), and what its relationships are to other entities. 
 
 - SQLAlchemy Columns
-- SQLAlchemy Relationships
+- [[SQLAlchemy Relationships|Relationships]]
   - Lazy loading
   - Joined (eagre) loading
   - Dynamic loading
