@@ -5,7 +5,7 @@ Demonstration of how to pass instructions through the `output_map`. This Item en
 
 This output_map will request only the Item name, and its free Options.
 
-*Note: In the actual project, the OptionValues are where the additional costs are stored, not Option*
+*Note: In the actual project, the OptionValues are where the additional costs are stored, not Option.*
 
 ### Entity Class
 
