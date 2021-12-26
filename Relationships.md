@@ -61,7 +61,7 @@ In the example code, `Item.options` will return a list of `Options`, but `Option
 
 - `order_by: str`: Specify the class name and property to order by use when returning the relationships. For example you could order by a column for the name, or a date, or a sort_order. The value must be a string, to avoid circular references. You can specify multiple columns to order by, using the list format (in a string): `options = relationship("Option", order_by="[Option.option_name, Option.id]")`.
 
-- `lazy: str = "lazy"`: Set the default loading method
+- `lazy: str = "lazy"`: Set the default loading method (see the Loading Methods section).
 
 - `primaryjoin: str`: Use a string to specify the logic to identify the related entity rows. Typically this is not needed if there is a basic `ForeignKey` specified. However, this can be used for more advanced relationships, or for relationships with multiple ForeignKeys to the same table, or to get around some joining error messages thrown by SQLAlchemy.
 
