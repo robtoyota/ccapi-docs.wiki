@@ -4,6 +4,7 @@ The `output_map` is a dict that is passed to the [[api_output()|API Output]] Ent
 Demonstration of how to pass instructions through the `output_map`. This Item entity can return its own values, as well as the Options associated with it. Item has a method to return the Options, filtered to only return free Options (no additional cost).
 
 This output_map will request only the Item name, and its free Options.
+*Note: In the actual project, the OptionValues are where the additional costs are stored, not Option*
 
 ### Entity Class
 
@@ -23,7 +24,12 @@ class Item(Entity):
   def options(self, free_options: bool = None):
     # Determine if this function should only return Options with no cost
     if free_options is True:
-      query = self.q_options.filter(text("option.additional_price=:val").options({'val': True}))
+      # Apply a filter to the `self.options` query, to check the additional_price value
+      query = self.q_options\
+        .filter(
+          text("option.additional_price=:val")\
+          .options({'val': True})
+        )
     else:
       query = self.q_options
     return query
