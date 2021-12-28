@@ -15,7 +15,7 @@ In order to allow the API to interact with the entity (for input/output, like GE
 The *key* of the dict is the name of the class property (eg the SQLAlchemy Column for input/output), or the name of the **API Method** (described below). The *value* of the dict is an `APIField()` instance, defined with the rules for the API interactions.
 
 ### API Methods
-An [[API Method]] is any method in the class that is decorated as an `@APIMethod()`. Typically the function is used to return a filtered list of related entities, or to output a calculation. These API Methods can be executed by regular Python code, and are not solely used for API Output. 
+An [[API Method]] is any method in the class that is decorated as an `@APIField.api_method()`. Typically the function is used to return a filtered list of related entities, or to output a calculation. These API Methods can be executed by regular Python code, and are not solely used for API Output. 
 
 If the API Method has parameters that need to be populated when using [[API Output]] to return data to the client, the [[Output Map]] can be used to pass the kwargs to the method.
 
